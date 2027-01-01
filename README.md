@@ -48,4 +48,9 @@ Here are some ideas to get you started:
 </p>
 
 <h3 align="center">Building. Breaking. Learning. Repeating. 🚀</h3>
+<h2 align="center">🌐 My 3D Contribution Graph</h2>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%">
+</p>
 
