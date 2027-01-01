@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="https://raw.githubusercontent.com/kumarsinghansh2007-dev/kumarsinghansh2007-dev/output/github-snake-dark.svg" width="100%">
 </p>
-\<h1 align="center">Hey, I'm Ansh 👋\</h1><h1 align="center">Hey, I'm Ansh 👋</h1>
+<h1 align="center">Hey, I'm Ansh 👋</h1>
 
 <h3 align="center">Aspiring Software Developer | BTech CSE Student</h3>
 
